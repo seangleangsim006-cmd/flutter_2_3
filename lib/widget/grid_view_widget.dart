@@ -62,8 +62,7 @@ class GridViewWidget extends StatelessWidget {
             childAspectRatio: 8 / 11,
           ),
           children: [
-            cardGrid(name: "Pizza", price: 25.99, image: "abc",),
-            cardGrid(name: "Burger", price: 10.00, image: "abc"),
+          
             cardGrid(name: "Rice & egg", price: 5.00, image: "abc"),
             cardGrid(name: "Coca cola", price: 2.00, image: "abc"),
            
